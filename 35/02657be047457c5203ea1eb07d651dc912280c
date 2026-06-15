@@ -1,0 +1,23 @@
+src/NovaTooltipField.php
+  s_8cba7bf758b65a::t_96187bc314bac6 86-92
+resources/js/components/TooltipField.vue
+  s_8cba7bf758b65a::t_518784545f84de 80-85
+  s_8cba7bf758b65a::t_9868a6e9ce5663 28-32
+  s_8cba7bf758b65a::t_826c41b545c16e 45,51,56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "3502657be047457c5203ea1eb07d651dc912280c",
+  "prompts": {},
+  "sessions": {
+    "s_8cba7bf758b65a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b703c27b-0021-4b7e-b270-22a5243ebfcd",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Tarvo Reinpalu <tarvo@versioon.ee>"
+    }
+  }
+}
