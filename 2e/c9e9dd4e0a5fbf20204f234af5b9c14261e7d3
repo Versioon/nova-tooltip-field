@@ -1,0 +1,21 @@
+dist/mix-manifest.json
+  s_8cba7bf758b65a::t_e28b94fc7ad2ae 2
+dist/js/field.js
+  s_8cba7bf758b65a::t_e28b94fc7ad2ae 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "2ec9e9dd4e0a5fbf20204f234af5b9c14261e7d3",
+  "prompts": {},
+  "sessions": {
+    "s_8cba7bf758b65a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b703c27b-0021-4b7e-b270-22a5243ebfcd",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Tarvo Reinpalu <tarvo@versioon.ee>"
+    }
+  }
+}
