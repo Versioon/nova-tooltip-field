@@ -25,6 +25,11 @@
                 :class="!tooltipTriggerTextStylingAsInlineStyle ? tooltipTriggerTextStyling : null"
                 :style="tooltipTriggerTextStylingAsInlineStyle ? tooltipTriggerTextStyling : null"
                 ></div>
+
+            <CopyButton
+                v-if="copyable && fieldValue"
+                :rounded="true"
+                @click.prevent.stop="copy"/>
         </div>
         <template #content>
             <TooltipContent :max-width="width">
@@ -37,15 +42,18 @@
 
 <script>
 import { Icon } from 'laravel-nova-ui'
+import { CopiesToClipboard } from 'laravel-nova'
 
 export default {
     components: {
         Icon,
     },
+    mixins: [CopiesToClipboard],
     props: ['field'],
 
     data() {
         return {
+            copyable: this.field.copyable || false,
             width: this.field.maxWidth || 300,
             theme: this.field.theme || 'plain',
             preventOverflow: this.field.preventOverflow || true,
@@ -68,6 +76,12 @@ export default {
     computed: {
         fieldValue() {
             return this.field.displayedAs || this.field.value
+        },
+    },
+
+    methods: {
+        copy() {
+            this.copyValueToClipboard(this.field.value)
         },
     }
 }

@@ -83,6 +83,13 @@ class NovaTooltipField extends Field
         ]);
     }
 
+    public function copyable(bool $copyable = true): self
+    {
+        return $this->withMeta([
+            'copyable' => $copyable,
+        ]);
+    }
+
     public function tooltipIcon(string|callable $tooltipIcon): self
     {
         $tooltipIcon = is_callable($tooltipIcon) ? $tooltipIcon() : $tooltipIcon;
