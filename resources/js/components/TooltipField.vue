@@ -12,7 +12,8 @@
         :auto-hide="autoHide"
         :boundary="boundary"
     >
-        <div class="inline-flex items-center gap-2 cursor-pointer">
+        <div class="inline-flex items-center gap-2 cursor-pointer"
+            @click.prevent.stop="copyable && fieldValue ? copy() : null">
             <Icon v-if="tooltipIcon"
                 :type="tooltipIconType"
                 :name="tooltipIcon"
