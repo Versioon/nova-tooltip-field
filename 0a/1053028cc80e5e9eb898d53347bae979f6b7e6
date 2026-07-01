@@ -1,0 +1,23 @@
+dist/mix-manifest.json
+  s_608a841ca3fe92::t_2c9f2b03e3d1f1 2
+dist/js/field.js
+  s_608a841ca3fe92::t_2c9f2b03e3d1f1 1
+resources/js/components/TooltipField.vue
+  s_608a841ca3fe92::t_a64d4fbae8cdb7 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.5",
+  "base_commit_sha": "0a1053028cc80e5e9eb898d53347bae979f6b7e6",
+  "prompts": {},
+  "sessions": {
+    "s_608a841ca3fe92": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c08c52d3-e4df-412f-b698-480ca5ff777b",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Tarvo Reinpalu <tarvo@versioon.ee>"
+    }
+  }
+}
