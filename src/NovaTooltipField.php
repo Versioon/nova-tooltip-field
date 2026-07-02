@@ -13,11 +13,19 @@ class NovaTooltipField extends Field
      */
     public $component = 'nova-tooltip-field';
 
-    public function maxWith(int $maxWidth): self
+    public function maxWidth(int $maxWidth): self
     {
         return $this->withMeta([
             'maxWidth' => $maxWidth,
         ]);
+    }
+
+    /**
+     * @deprecated Use maxWidth() instead.
+     */
+    public function maxWith(int $maxWidth): self
+    {
+        return $this->maxWidth($maxWidth);
     }
 
     public function theme(string $theme): self

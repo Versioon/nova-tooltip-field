@@ -2,6 +2,7 @@
   <div>
     <Tooltip
         @tooltip-show="fetchOnce"
+        :disabled="!fieldValue"
         :triggers="triggers"
         :distance="distance"
         :skidding="skidding"
