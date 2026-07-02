@@ -1,0 +1,23 @@
+dist/js/field.js
+  s_1e7e7a07cac9e3::t_504c2952f0d143 1
+dist/mix-manifest.json
+  s_1e7e7a07cac9e3::t_504c2952f0d143 2
+resources/js/components/DetailField.vue
+  s_1e7e7a07cac9e3::t_ca1001b18aeba2 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.8",
+  "base_commit_sha": "c777e237ffdd2447387a13d1ebcd48e11d38965c",
+  "prompts": {},
+  "sessions": {
+    "s_1e7e7a07cac9e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2b244415-9238-4fde-8ddc-867bce105cc4",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Tarvo Reinpalu <tarvo@versioon.ee>"
+    }
+  }
+}
