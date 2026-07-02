@@ -12,8 +12,9 @@
         :auto-hide="autoHide"
         :boundary="boundary"
     >
-        <div class="inline-flex items-center gap-2 cursor-pointer"
-            @click.prevent.stop="copyable && fieldValue ? copy() : null">
+        <CopyButton
+            v-if="copyable && fieldValue"
+            @click.prevent.stop="copy">
             <Icon v-if="tooltipIcon"
                 :type="tooltipIconType"
                 :name="tooltipIcon"
@@ -26,11 +27,21 @@
                 :class="!tooltipTriggerTextStylingAsInlineStyle ? tooltipTriggerTextStyling : null"
                 :style="tooltipTriggerTextStylingAsInlineStyle ? tooltipTriggerTextStyling : null"
                 ></div>
+        </CopyButton>
 
-            <CopyButton
-                v-if="copyable && fieldValue"
-                :rounded="true"
-                @click.prevent.stop="copy"/>
+        <div v-else class="inline-flex items-center gap-2">
+            <Icon v-if="tooltipIcon"
+                :type="tooltipIconType"
+                :name="tooltipIcon"
+                class="inline-block"
+                :class="!tooltipTriggerIconStylingAsInlineStyle ? tooltipTriggerIconStyling : null"
+                :style="tooltipTriggerIconStylingAsInlineStyle ? tooltipTriggerIconStyling : null"/>
+
+            <div v-if="title"
+                v-html="title"
+                :class="!tooltipTriggerTextStylingAsInlineStyle ? tooltipTriggerTextStyling : null"
+                :style="tooltipTriggerTextStylingAsInlineStyle ? tooltipTriggerTextStyling : null"
+                ></div>
         </div>
         <template #content>
             <TooltipContent :max-width="width">

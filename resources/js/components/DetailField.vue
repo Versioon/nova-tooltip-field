@@ -1,19 +1,19 @@
 <template>
     <PanelItem :index="index" :field="field">
         <template #value>
-            <TooltipField :field="field" />
+            <div v-html="fieldValue"></div>
         </template>
     </PanelItem>
 </template>
 
 <script>
-
-import TooltipField from './TooltipField'
-
 export default {
-    components: {
-        TooltipField,
-    },
     props: ['index', 'resource', 'resourceName', 'resourceId', 'field'],
+
+    computed: {
+        fieldValue() {
+            return this.field.displayedAs || this.field.value
+        },
+    },
 }
 </script>
