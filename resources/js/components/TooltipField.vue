@@ -64,29 +64,58 @@ export default {
     mixins: [CopiesToClipboard],
     props: ['field'],
 
-    data() {
-        return {
-            copyable: this.field.copyable || false,
-            width: this.field.maxWidth || 300,
-            theme: this.field.theme || 'plain',
-            preventOverflow: this.field.preventOverflow || true,
-            autoHide: this.field.autoHide || true,
-            triggers: this.field.triggers || ['hover'],
-            placement: this.field.placement || 'top-start',
-            distance: this.field.distance || 0,
-            skidding: this.field.skidding || 3,
-            boundary: this.field.boundary || 'window',
-            title: this.field.tooltip || null,
-            tooltipIcon: this.field.tooltipIcon || null,
-            tooltipIconType: this.field.tooltipIconType || 'solid',
-            tooltipTriggerTextStyling: this.field.tooltipTriggerTextStyling || 'text-gray-500 dark:text-gray-400',
-            tooltipTriggerTextStylingAsInlineStyle: this.field.tooltipTriggerTextStylingAsInlineStyle || false,
-            tooltipTriggerIconStyling: this.field.tooltipTriggerIconStyling || 'text-gray-500 dark:text-gray-400',
-            tooltipTriggerIconStylingAsInlineStyle: this.field.tooltipTriggerIconStylingAsInlineStyle || false,
-        }
-    },
-
     computed: {
+        copyable() {
+            return this.field.copyable || false
+        },
+        width() {
+            return this.field.maxWidth || 300
+        },
+        theme() {
+            return this.field.theme || 'plain'
+        },
+        preventOverflow() {
+            return this.field.preventOverflow || true
+        },
+        autoHide() {
+            return this.field.autoHide || true
+        },
+        triggers() {
+            return this.field.triggers || ['hover']
+        },
+        placement() {
+            return this.field.placement || 'top-start'
+        },
+        distance() {
+            return this.field.distance || 0
+        },
+        skidding() {
+            return this.field.skidding || 3
+        },
+        boundary() {
+            return this.field.boundary || 'window'
+        },
+        title() {
+            return this.field.tooltip || null
+        },
+        tooltipIcon() {
+            return this.field.tooltipIcon || null
+        },
+        tooltipIconType() {
+            return this.field.tooltipIconType || 'solid'
+        },
+        tooltipTriggerTextStyling() {
+            return this.field.tooltipTriggerTextStyling || 'text-gray-500 dark:text-gray-400'
+        },
+        tooltipTriggerTextStylingAsInlineStyle() {
+            return this.field.tooltipTriggerTextStylingAsInlineStyle || false
+        },
+        tooltipTriggerIconStyling() {
+            return this.field.tooltipTriggerIconStyling || 'text-gray-500 dark:text-gray-400'
+        },
+        tooltipTriggerIconStylingAsInlineStyle() {
+            return this.field.tooltipTriggerIconStylingAsInlineStyle || false
+        },
         fieldValue() {
             return this.field.displayedAs || this.field.value
         },
