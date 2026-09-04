@@ -1,0 +1,23 @@
+resources/js/components/TooltipField.vue
+  s_16dfb97a3fff7a::t_6b661897e1a32c 68-118
+dist/js/field.js
+  s_16dfb97a3fff7a::t_4656144cf468c2 1
+dist/mix-manifest.json
+  s_16dfb97a3fff7a::t_4656144cf468c2 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.0",
+  "base_commit_sha": "8864c271596761e74e1e01926480f028567ab2e4",
+  "prompts": {},
+  "sessions": {
+    "s_16dfb97a3fff7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c79ec05-fcf3-47d0-bc70-57855d0b7652",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Tarvo Reinpalu <tarvo@versioon.ee>"
+    }
+  }
+}
